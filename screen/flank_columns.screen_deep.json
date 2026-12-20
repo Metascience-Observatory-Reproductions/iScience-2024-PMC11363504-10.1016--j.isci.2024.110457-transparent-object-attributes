@@ -1,0 +1,84 @@
+{
+ "file": "screen/flank_columns.csv",
+ "analysed_at": "2026-12-20T12:01:49+00:00",
+ "n_sequences": 52,
+ "hits": [],
+ "error": "timeout after 600s (hits are those found before it)",
+ "options": {
+  "deep": true,
+  "gpu": false,
+  "matchers": [
+   "ordered",
+   "sorted",
+   "trend"
+  ],
+  "raster": false
+ },
+ "provenance": {
+  "rngdetect_version": "0.6.1",
+  "code_sha256": "05c3a97982b4f450",
+  "tool": {
+   "schema": "tool-stamp/1",
+   "tool": "rngdetect",
+   "version": "0.6.1",
+   "git_commit": "53a53052f9fd9a2217ba14b8614f22b962e81a9a",
+   "git_dirty": true,
+   "code_sha256": "05c3a97982b4f45023d9b9afacbc11fad2ecd8fcad932f2f0dd076d54f02cca1"
+  },
+  "index": {
+   "n_streams": 34246,
+   "n_seeds": 1105,
+   "stream_specs": [
+    "matlab:normal",
+    "matlab_v4:normal",
+    "matlab_v4:uniform",
+    "matlab_v5:normal",
+    "matlab_v5:uniform",
+    "numpy_legacy:normal:even",
+    "numpy_legacy:normal:even:w1",
+    "numpy_legacy:normal:odd",
+    "numpy_legacy:normal:odd:w1",
+    "numpy_legacy:uniform",
+    "numpy_legacy:uniform:w1",
+    "numpy_mt19937:normal",
+    "numpy_mt19937:uniform",
+    "numpy_pcg64:normal",
+    "numpy_pcg64:uniform",
+    "python_random:normal:even",
+    "python_random:normal:even:w1",
+    "python_random:normal:normalvariate",
+    "python_random:normal:odd",
+    "python_random:normal:odd:w1",
+    "python_random:uniform",
+    "python_random:uniform:w1",
+    "r_mt:normal:even",
+    "r_mt:normal:odd",
+    "r_mt:uniform",
+    "stata_kiss32:normal",
+    "stata_kiss32:normal:invnormal",
+    "stata_kiss32:uniform",
+    "stata_mt64:normal",
+    "stata_mt64:normal:invnormal",
+    "stata_mt64:uniform"
+   ],
+   "raw_length": 16000,
+   "fingerprint_sha256": "7c161c9ad0b307d2"
+  }
+ },
+ "source_kinds": [
+  "tabular"
+ ],
+ "sequence_stats": {
+  "tabular": {
+   "sequences": 52,
+   "families": 51,
+   "plausible_families": 51,
+   "n_ge_8": 52,
+   "n_ge_20": 12,
+   "n_ge_30": 12,
+   "plausible_n_ge_30": 12,
+   "max_n": 40
+  }
+ },
+ "seconds": 600.02
+}
